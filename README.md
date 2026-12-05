@@ -1,32 +1,73 @@
-# React + TypeScript + Vite
+# 🏥 Sanjeevani AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### AI-Powered Smart Healthcare and Emergency Management System
 
-Currently, two official plugins are available:
+Sanjeevani AI is a smart healthcare platform designed to improve hospital operations, patient services, and emergency management through a unified digital system.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- Patient Portal
+- AI-Assisted Symptom Analysis
+- Hospital Management Dashboard
+- Ambulance Management
+- Emergency Incident Management
+- Hospital Network Map
+- OPD Token Management
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💻 Technologies Used
 
-## Expanding the Oxlint configuration
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Supabase
+- Gemini API (optional)
+- Leaflet Maps
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## ⚙️ Installation and Setup
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### 2. Open the project folder
+
+```bash
+cd Sanjeevani-AI
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file using `.env.example` and add the required configuration.
+
+### 5. Run the project
+
+```bash
+npm run dev
+```
+
+## 🏗️ Production Build
+
+```bash
+npm run build
+```
+
+## 📌 Project Status
+
+Academic project – developed and tested as a prototype. Further improvements are in progress.
+
+## 👨‍💻 Developer
+
+Arun Kumar
+
+## 📜 License
+
+To be decided.
