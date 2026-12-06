@@ -1,3 +1,4 @@
+
 # Logs
 logs
 *.log
@@ -7,25 +8,27 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies and build
+node_modules/
+dist/
+dist-ssr/
 *.local
+
+# Environment secrets
+.env
+.env.*
+!.env.example
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
-.env .env.* !.env.example "This PC - Shortcut.lnk"
 
-
-.env
-.env.*
-!.env.example
+# Unnecessary shortcut
 /This PC - Shortcut.lnk
